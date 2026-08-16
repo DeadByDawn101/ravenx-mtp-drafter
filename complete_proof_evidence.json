@@ -1,0 +1,76 @@
+{
+  "results": {
+    "model": {
+      "name": "RavenX-IQ-Qwen3.8-27B",
+      "layers": 64
+    },
+    "mtp_detection": {
+      "config": true,
+      "weights": 0,
+      "status": "STRIPPED \u2014 ESI INJECTION REQUIRED"
+    },
+    "bfv_5pass": {
+      "sims": [
+        0.9977014660835266,
+        0.9977015852928162,
+        0.9977015852928162,
+        0.9977015852928162,
+        0.9977015852928162
+      ],
+      "all_passed": false
+    },
+    "ckks_5pass": {
+      "sims": [
+        1.0000001192092896,
+        1.0000001192092896,
+        1.0000001192092896,
+        1.0000001192092896,
+        1.0000001192092896
+      ],
+      "all_passed": true
+    },
+    "3layer_stack": {
+      "similarity": 0.9977014660835266,
+      "time_ms": 9.578943252563477,
+      "passed": false
+    },
+    "encrypted_inference": {
+      "cleartext": -23844222976.0,
+      "encrypted": -23844225654.771496,
+      "error_pct": 1.1234467562710532e-05,
+      "time_ms": 10.553121566772461
+    },
+    "mtp_speedup": {
+      "speedup": 5.728583461072345,
+      "effective_ms": 1.8421869277954102
+    },
+    "esi_drafter": {
+      "params": 70718208,
+      "logits": [
+        1,
+        1,
+        248320
+      ],
+      "verify": [
+        1,
+        1,
+        5
+      ]
+    },
+    "esi_auth": {
+      "authorized": 1.0000001192092896,
+      "rogue": -0.22856058180332184,
+      "ratio": 4.191807848765755
+    },
+    "reverse_esi": {
+      "params": 1901440,
+      "mix_rate": 0.5447889566421509,
+      "activation_change": 0.14605794847011566
+    }
+  },
+  "elapsed": 1.6572132110595703,
+  "timestamp": "2026-08-16T12:37:38",
+  "hardware": "Apple M4 Max 128GB",
+  "patent": "#64/134,680",
+  "assignee": "RavenX AI Labs LLC"
+}
